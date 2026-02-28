@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Email HW3</title>
+    <style>
+     @media screen and (max-width: 620px) {
+        .container { width: 100% !important; }
+        .stack { display: block !important; width: 100% !important; }
+        .stack-pad { padding-left: 0 !important; padding-right: 0 !important; }
+        .h1 { font-size: 24px !important; }
+        .h2 { font-size: 18px !important; }
+        .body-text { font-size: 16px !important; }
+        .btn { width: 100% !important; text-align: center !important; }
+      }
+
+      .btn:hover { filter: brightness(0.9); }
+      .link:hover { text-decoration: underline !important; }
+
+      @keyframes nudge {
+        0% { transform: translateX(0); }
+        25% { transform: translateX(-2px); }
+        50% { transform: translateX(2px); }
+        75% { transform: translateX(-2px); }
+        100% { transform: translateX(0); }
+      }
+      .animate-nudge { animation: nudge 1.2s ease-in-out 1; }
+      .toggle { display: none; }
+      .reveal { display: none; }
+      .toggle:checked + .reveal { display: block !important; }
+
+      .tabradio { display:none; }
+      .tab { display:none; }
+      #tab1:checked ~ .tabs #content1,
+      #tab2:checked ~ .tabs #content2 { display:block !important; }
+      .tablabel {
+        display:inline-block;
+        padding:10px 14px;
+        margin:0 6px 10px 0;
+        border-radius:6px;
+        border:1px solid #e5e7eb;
+        font-family: Arial, sans-serif;
+        font-size:14px;
+        cursor:pointer;
+        background:#ffffff;
+      }
+      #tab1:checked ~ .tablabels label[for="tab1"],
+      #tab2:checked ~ .tablabels label[for="tab2"] {
+        background:#2563eb; color:#ffffff; border-color:#2563eb;
+      }
+        </style>
+  </head>
+
+  <body style="margin:0; padding:0; background-color:#f4f4f4;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#f4f4f4;">
+<tr>
+  <td align="center" style="padding:20px 10px;">
+    <table role="presentation" width="600" cellspacing="0" cellpadding="0" border="0"
+            style="width:600px; max-width:600px; background-color:#ffffff; border-collapse:collapse;">
+            <tr>
+              <td align="center" style="padding:24px 20px 10px 20px;">
+<h1 style="color:#333333; font-family:Arial, sans-serif;">
+          Upcoming Fundraiser
+        </h1>
+        <h2> Together We Can Make A Difference!!!</h2>
+        <p style="color:#777777; font-family:Arial, sans-serif;">
+          Please Come Join US!!!
+        </p>
+              </td>
+            </tr>
+
+<tr>
+  <td align="center" style="padding:16px 20px;">
+ <img
+                  src="https://img.freepik.com/free-vector/hand-drawn-fundraising-event-poster_23-2150867333.jpg?semt=ais_hybrid&w=740&q=80"
+                  alt="Fundraiser Poster"
+                  width="560"
+                  style="display:block; width:100%; max-width:560px; height:auto; border:0;"
+                >
+  </td>
+</tr>
+<tr>
+  <td align="left" background="https://wallpapers.com/images/hd/dark-orange-background-ufee048v9o6p6eqt.jpg"
+                style="padding:20px; background-color:#0f172a; background-image:url('https://wallpapers.com/images/hd/dark-orange-background-ufee048v9o6p6eqt.jpg');
+                  background-size:cover; background-repeat:no-repeat; background-position:center;">
+  <h2 align="center" style="margin:0 0 10px 0; font-family:Arial, sans-serif; color:#333333; font-size:18px; line-height:1.3;">
+How You Can Help
+  </h2>
+  <p> Please come support local vendors and small businesses! 
+    A majority of the proceeds are donated to the foundation and anything is greatly appreciated!
+  </p>
+</td>
+</tr> 
+
+
+<tr>
+  <td align="center" style="padding:24px 20px 28px 20px;">
+      <a
+                   href="#"
+                  class="btn animate-nudge"
+                  style="
+                    display:inline-block;
+                    background-color:#2563eb;
+                    color:#ffffff;
+                    padding:16px 28px;
+                    text-decoration:none;
+                    font-family:Arial, sans-serif;
+                    font-size:15px;
+                    border-radius:8px;
+                    line-height:1;
+                    margin-bottom:12px;
+                  "
+                  aria-label="RSVP for the fundraiser">
+                  RSVP Now
+                </a> 
+                <br />
+                 <a
+                  href="#"
+                  class="btn"
+                  style="
+                    display:inline-block;
+                    background-color:#16a34a;
+                    color:#ffffff;
+                    padding:16px 28px;
+                    text-decoration:none;
+                    font-family:Arial, sans-serif;
+                    font-size:15px;
+                    border-radius:8px;
+                    line-height:1;
+                  "
+                  aria-label="Donate to the fundraiser"
+                >
+                  Donate
+                </a>
+
+                <div style="height:12px; line-height:0; font-size:0;">&nbsp;</div>
+
+                <p style="margin:0; font-family:Arial, sans-serif; font-size:12px; color:#6b7280;">
+                  Follow updates:
+                  <a class="link" href="https://www.instagram.com/" style="color:#2563eb; text-decoration:none;">Instagram</a>
+                  •
+                  <a class="link" href="https://www.facebook.com/" style="color:#2563eb; text-decoration:none;">Facebook</a>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:18px 20px;">
+                <h2 class="h2" style="margin:0 0 12px 0; font-family:Arial, sans-serif; color:#111827; font-size:18px;">
+                  Featured Highlights
+                </h2>
+
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;">
+                  <tr>
+                    <td class="stack" width="50%" valign="top" style="padding-right:10px;">
+                      <div style="border:1px solid #e5e7eb; border-radius:10px; padding:12px;">
+                        <h3 style="margin:0 0 6px 0; font-family:Arial, sans-serif; color:#111827; font-size:16px;">
+                          Local Vendors
+                        </h3>
+                        <p class="body-text" style="margin:0; font-family:Arial, sans-serif; color:#4b5563; font-size:14px; line-height:1.6;">
+                          Shop handmade goods, snacks, and small business booths. Bring a friend to support the community.
+                        </p>
+                      </div>
+                    </td>
+
+                    <td class="stack" width="50%" valign="top" style="padding-left:10px;">
+                      <div style="border:1px solid #e5e7eb; border-radius:10px; padding:12px;">
+                        <h3 style="margin:0 0 6px 0; font-family:Arial, sans-serif; color:#111827; font-size:16px;">
+                          Live Activities
+                        </h3>
+                        <p class="body-text" style="margin:0; font-family:Arial, sans-serif; color:#4b5563; font-size:14px; line-height:1.6;">
+                          Music, raffles, and family-friendly games. Check in at the welcome table for the schedule.
+                        </p>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:0 20px 18px 20px;">
+                <h2 class="h2" style="margin:0 0 12px 0; font-family:Arial, sans-serif; color:#111827; font-size:18px;">
+                  Ways to Support
+                </h2>
+
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;">
+                  <tr>
+                    <td class="stack" width="33.33%" valign="top" style="padding-right:8px;">
+                      <div style="border:1px solid #e5e7eb; border-radius:10px; padding:12px;">
+                        <h3 style="margin:0 0 6px 0; font-family:Arial, sans-serif; font-size:15px; color:#111827;">
+                          Attend
+                        </h3>
+                        <p class="body-text" style="margin:0; font-family:Arial, sans-serif; font-size:14px; color:#4b5563; line-height:1.6;">
+                          Show up and invite others. Attendance boosts our reach.
+                        </p>
+                      </div>
+                    </td>
+
+                    <td class="stack" width="33.33%" valign="top" style="padding:0 4px;">
+                      <div style="border:1px solid #e5e7eb; border-radius:10px; padding:12px;">
+                        <h3 style="margin:0 0 6px 0; font-family:Arial, sans-serif; font-size:15px; color:#111827;">
+                          Share
+                        </h3>
+                        <p class="body-text" style="margin:0; font-family:Arial, sans-serif; font-size:14px; color:#4b5563; line-height:1.6;">
+                          Post the flyer and tag us so friends can join.
+                        </p>
+                      </div>
+                    </td>
+
+                    <td class="stack" width="33.33%" valign="top" style="padding-left:8px;">
+                      <div style="border:1px solid #e5e7eb; border-radius:10px; padding:12px;">
+                        <h3 style="margin:0 0 6px 0; font-family:Arial, sans-serif; font-size:15px; color:#111827;">
+                          Donate
+                        </h3>
+                        <p class="body-text" style="margin:0; font-family:Arial, sans-serif; font-size:14px; color:#4b5563; line-height:1.6;">
+                          Any amount helps fund programs and community resources.
+                        </p>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:0 20px 18px 20px;">
+                <h2 class="h2" style="margin:0 0 10px 0; font-family:Arial, sans-serif; color:#111827; font-size:18px;">
+                  Event Info
+                </h2>
+
+                <label for="details" style="display:inline-block; font-family:Arial, sans-serif; font-size:14px; color:#2563eb; cursor:pointer;">
+                   Click to show event details
+                </label>
+
+                <input id="details" class="toggle" type="checkbox" />
+
+                <div class="reveal" style="margin-top:10px; border:1px solid #e5e7eb; border-radius:10px; padding:12px;">
+                  <p style="margin:0; font-family:Arial, sans-serif; font-size:14px; color:#374151; line-height:1.6;">
+                    <strong>Date:</strong> (Add your real date)<br />
+                    <strong>Time:</strong> (Add your real time)<br />
+                    <strong>Location:</strong> (Add your real location)<br />
+                    <strong>What to bring:</strong> Comfortable shoes + your friends!
+                  </p>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:0 20px 22px 20px;">
+                <h2 class="h2" style="margin:0 0 10px 0; font-family:Arial, sans-serif; color:#111827; font-size:18px;">
+                  More Info
+                </h2>
+
+                <input class="tabradio" type="radio" name="tabs" id="tab1" checked />
+                <input class="tabradio" type="radio" name="tabs" id="tab2" />
+
+                <div class="tablabels">
+                  <label class="tablabel" for="tab1">Why it matters</label>
+                  <label class="tablabel" for="tab2">How donations help</label>
+                </div>
+
+                <div class="tabs">
+                  <div id="content1" class="tab" style="border:1px solid #e5e7eb; border-radius:10px; padding:12px;">
+                    <p style="margin:0; font-family:Arial, sans-serif; font-size:14px; color:#374151; line-height:1.6;">
+                      This fundraiser supports community programs and helps local businesses thrive through visibility and support.
+                    </p>
+                  </div>
+
+                  <div id="content2" class="tab" style="border:1px solid #e5e7eb; border-radius:10px; padding:12px;">
+                    <p style="margin:0; font-family:Arial, sans-serif; font-size:14px; color:#374151; line-height:1.6;">
+                      Donations go toward supplies, outreach, and direct foundation support. We’ll share a post-event update with impact highlights.
+                    </p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+  <td align="center" style="padding:0 20px 18px 20px;">
+    <div style="line-height:0; font-size:0; height:14px;">&nbsp;</div>
+    <p style="margin:0; font-family:Arial, sans-serif; font-size:12px; line-height:1.6; color:#777777;">
+      Thank you for supporting our fundraiser.
+    </p>
+  </td>
+</tr>
+<tr>
+  <td align="center" style="padding:16px 20px 24px 20px;">
+      <div style="text-align:center; font-size:12px; color:#999999; font-family:Arial, sans-serif;">
+        <p>
+          © 2026 Anthony Jimenez · Comp 584
+        </p>
+      </div>
+  </td>
+</tr> 
+ </table>
+  </td>
+  </tr>
+</table>
+  </body>
+</html>
